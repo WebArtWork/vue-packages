@@ -49,3 +49,5 @@ jobs:
                   push-git-tags: true
               env:
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+                  # scripts/release.mjs asks gh whether a tagged version has its GitHub release.
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

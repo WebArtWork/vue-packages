@@ -1,0 +1,11 @@
+{
+	"extends": "./tsconfig.base.json",
+	"compilerOptions": {
+		"types": ["vitest/globals"],
+		// The type check reads the sources, so it needs no build first; packages still import each other by name.
+		"paths": {
+			"@wawjs/vue-core": ["./packages/vue-core/src/index.ts"]
+		}
+	},
+	"include": ["packages/*/src", "vitest.config.ts"]
+}

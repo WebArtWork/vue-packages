@@ -1,0 +1,57 @@
+{
+	"name": "@wawjs/vue-translate",
+	"version": "3.0.0",
+	"description": "Translations for Vue 3 App ITKP apps: English source text as the key, a plugin, useTranslate() and <T>, safe for pre-rendering.",
+	"license": "MIT",
+	"author": "Web Art Work",
+	"type": "module",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/WebArtWork/vue-packages.git",
+		"directory": "packages/vue-translate"
+	},
+	"homepage": "https://vue-app.webart.work/translate",
+	"bugs": {
+		"url": "https://github.com/WebArtWork/vue-packages/issues"
+	},
+	"keywords": [
+		"vue",
+		"vue 3",
+		"wawjs",
+		"app-itkp",
+		"i18n",
+		"translate"
+	],
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"files": [
+		"dist",
+		"README.md",
+		"AI.md",
+		"CHANGELOG.md",
+		"BREAKING.md",
+		"LICENSE"
+	],
+	"sideEffects": false,
+	"scripts": {
+		"build": "tsc -p tsconfig.build.json"
+	},
+	"peerDependencies": {
+		"vue": "^3.5.0"
+	},
+	"dependencies": {
+		"@wawjs/vue-core": "^3.0.0"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"engines": {
+		"node": ">=20"
+	}
+}

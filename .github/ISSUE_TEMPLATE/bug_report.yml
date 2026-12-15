@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in a package does not work as documented.
+labels: ['bug']
+body:
+    - type: input
+      id: package
+      attributes:
+          label: Package
+          description: The package and version, for example `@wawjs/vue-core@3.0.0`.
+      validations:
+          required: true
+    - type: input
+      id: vue
+      attributes:
+          label: Vue version
+          description: The `vue` version of your app.
+      validations:
+          required: true
+    - type: dropdown
+      id: rendering
+      attributes:
+          label: Rendering
+          multiple: true
+          options:
+              - Browser
+              - SSR or prerender
+      validations:
+          required: true
+    - type: textarea
+      id: description
+      attributes:
+          label: What happens
+          description: What you did, what you expected and what happened instead. Add logs and a minimal reproduction if you can.
+      validations:
+          required: true
